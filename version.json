@@ -1,9 +1,9 @@
 {
     "Pro":  {
-                "version":  "1.6.0",
-                "url":  "https://github.com/HaKaiChi1/native_mytl-release/releases/download/v1.6.0-pro/native_mytl-Pro-Setup-v1.6.0.exe",
-                "sha256":  "b4268533efb4e4d28530914570e755ead1d44e65455fdedce1f303fda4d59f8d",
-                "size":  64256076,
-                "notes":  "- Hình chuyển động mượt và đều hơn, đỡ mỏi mắt (khuyên dùng 120 FPS, tắt VSync).\n- Dòng FPS hiện khoảng 83 là bình thường: đó là số hình mới thật sự mỗi giây.\n- Tắt Tàn Sát thì Tự Đánh trở về như trước khi bật.\n- Control Manager – Ngọc Rồng Đen: thêm nút Gb nổ giữa, Gb bám sát.\n- Từ bản này ToolManager tự hỏi khi có bản mới, bấm Có là tự cập nhật."
+                "version":  "1.7.0",
+                "url":  "https://github.com/HaKaiChi1/native_mytl-release/releases/download/v1.7.0-pro/native_mytl-Pro-Setup-v1.7.0.exe",
+                "sha256":  "66d60ef17deece6a5ba817f5b9494534da7c633b8bbd7848202297b08588e721",
+                "size":  64258024,
+                "notes":  "- Control Manager – Ngọc Rồng Đen: thêm nút Gb nổ dần. Giống Capsule Goback, nhưng các acc bật khiên ngay sau khi dùng capsule và nổ lần lượt cách nhau 0,1 giây (acc ít máu nổ trước), tránh dồn sát thương lẫn nhau."
             }
 }
