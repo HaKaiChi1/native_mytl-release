@@ -1,9 +1,9 @@
 {
     "Pro":  {
-                "version":  "1.9.0",
-                "url":  "https://github.com/HaKaiChi1/native_mytl-release/releases/download/v1.9.0-pro/native_mytl-Pro-Setup-v1.9.0.exe",
-                "sha256":  "bea296d297a26921650fff9982ad8ef3210b6920b3c2394e3746796ab7508606",
-                "size":  68210269,
-                "notes":  "- Tái tạo năng lượng (Xayda): hào quang mới 3 giai đoạn theo máu.\n- Tự phát nổ (Xayda): quả cầu năng lượng mới, lớn dần theo thời gian gồng.\n- Kaioken: hào quang mới.\n- Thu Gọn Hành Trang / Rương Đồ: ô đồ hiện thêm số sao, cấp, hạn sử dụng và số lượng."
+                "version":  "1.10.0",
+                "url":  "https://github.com/HaKaiChi1/native_mytl-release/releases/download/v1.10.0-pro/native_mytl-Pro-Setup-v1.10.0.exe",
+                "sha256":  "f946f8e03bbca0c1e5b4b4d6fd490189d63baa3bc6373a3a7ceb285c2fc40c15",
+                "size":  68835072,
+                "notes":  "- Chiêu Trói: lồng xích đỏ và dây xích mới.\n- Tự phát nổ (Xayda): quả cầu năng lượng đậm màu hơn khi gồng.\n- Danh sách người trong khu: cuộn được khi đông (lăn chuột hoặc giữ kéo), boss luôn ở trên.\n- NRSĐ: dòng của người đang ôm ngọc hiện to hơn."
             }
 }
