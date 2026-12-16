@@ -1,9 +1,9 @@
 {
     "Pro":  {
-                "version":  "1.11.0",
-                "url":  "https://github.com/HaKaiChi1/native_mytl-release/releases/download/v1.11.0-pro/native_mytl-Pro-Setup-v1.11.0.exe",
-                "sha256":  "ca052288d50710e1aa7cb3e8a158a9d304eae664cabedfd0c28a8253d748c378",
-                "size":  81596103,
-                "notes":  "- Cửa sổ nhỏ (zoom 1): chữ mịn hơn và không vẽ đất, cây, vật thể map cho nhẹ máy.\n- Dịch chuyển theo ID: tự mặc cải trang dịch chuyển rồi mặc lại đồ cũ.\n- Đưa đồ cho đệ tử không còn tự bật bảng đệ tử.\n- Sửa bấm lệch dòng ở bảng chọn map và chọn khu.\n- NRSĐ: dòng người ôm ngọc gọn lại.\n- ToolManager: thêm Thông tin tele (tên acc | ID) và chọn tên ở Char ID tele; đổi Proxy hiện sẵn proxy cũ.\n- Bộ cài có sẵn app giải captcha, dùng bằng cách nhập link."
+                "version":  "1.11.1",
+                "url":  "https://github.com/HaKaiChi1/native_mytl-release/releases/download/v1.11.1-pro/native_mytl-Pro-Setup-v1.11.1.exe",
+                "sha256":  "54ec7bc47fdb08c5dc9acf06660ad110cfe3d189c1cd4dc235fcba4b7fc51dfa",
+                "size":  81551588,
+                "notes":  "- Cập nhật không còn ghi đè app giải captcha đã có sẵn trên máy (bản giải trên máy được giữ nguyên). Chỉ máy cài mới mới được kèm bản giải qua link.\n- Nếu bản 1.11.0 đã làm mất chế độ giải trên máy, hãy chép lại thư mục inference bản đầy đủ một lần."
             }
 }
