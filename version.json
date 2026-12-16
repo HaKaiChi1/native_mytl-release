@@ -1,9 +1,9 @@
 {
     "Pro":  {
-                "version":  "1.10.0",
-                "url":  "https://github.com/HaKaiChi1/native_mytl-release/releases/download/v1.10.0-pro/native_mytl-Pro-Setup-v1.10.0.exe",
-                "sha256":  "f946f8e03bbca0c1e5b4b4d6fd490189d63baa3bc6373a3a7ceb285c2fc40c15",
-                "size":  68835072,
-                "notes":  "- Chiêu Trói: lồng xích đỏ và dây xích mới.\n- Tự phát nổ (Xayda): quả cầu năng lượng đậm màu hơn khi gồng.\n- Danh sách người trong khu: cuộn được khi đông (lăn chuột hoặc giữ kéo), boss luôn ở trên.\n- NRSĐ: dòng của người đang ôm ngọc hiện to hơn."
+                "version":  "1.11.0",
+                "url":  "https://github.com/HaKaiChi1/native_mytl-release/releases/download/v1.11.0-pro/native_mytl-Pro-Setup-v1.11.0.exe",
+                "sha256":  "ca052288d50710e1aa7cb3e8a158a9d304eae664cabedfd0c28a8253d748c378",
+                "size":  81596103,
+                "notes":  "- Cửa sổ nhỏ (zoom 1): chữ mịn hơn và không vẽ đất, cây, vật thể map cho nhẹ máy.\n- Dịch chuyển theo ID: tự mặc cải trang dịch chuyển rồi mặc lại đồ cũ.\n- Đưa đồ cho đệ tử không còn tự bật bảng đệ tử.\n- Sửa bấm lệch dòng ở bảng chọn map và chọn khu.\n- NRSĐ: dòng người ôm ngọc gọn lại.\n- ToolManager: thêm Thông tin tele (tên acc | ID) và chọn tên ở Char ID tele; đổi Proxy hiện sẵn proxy cũ.\n- Bộ cài có sẵn app giải captcha, dùng bằng cách nhập link."
             }
 }
