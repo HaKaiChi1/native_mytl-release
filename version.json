@@ -1,9 +1,9 @@
 {
     "Pro":  {
-                "version":  "1.8.0",
-                "url":  "https://github.com/HaKaiChi1/native_mytl-release/releases/download/v1.8.0-pro/native_mytl-Pro-Setup-v1.8.0.exe",
-                "sha256":  "1e6e155442b10bde713e142fd3f81a41e4178f8b468bcc995018996462f4fd55",
-                "size":  66164391,
-                "notes":  "- Bóng sau lưng: bóng thần khí lớn sau lưng nhân vật của bạn (bật/tắt: Cài Đặt Hiển Thị \u003e Bóng Sau Lưng). Đổi bóng: chép 1 ảnh vào Data\\Bong.\n- Danh hiệu riêng trên đầu, hiện 5 giây / ẩn 5 giây (bật/tắt: Cài Đặt Hiển Thị \u003e Danh Hiệu Riêng). Đổi danh hiệu: chép 1 ảnh banner vào Data\\DanhHieu.\n- Dính Thái Dương Hạ San không còn trắng màn hình.\n- Log Up (Auto Train) giao diện mới dạng thẻ.\n- ToolManager: thêm mục Cập nhật trên thanh menu và số phiên bản ở góc phải; có bản mới thì hiện chữ cam Đã có version mới, không tự bật hộp thoại khi mở.\n- Bỏ tùy chọn Ẩn Thanh Chat TG."
+                "version":  "1.9.0",
+                "url":  "https://github.com/HaKaiChi1/native_mytl-release/releases/download/v1.9.0-pro/native_mytl-Pro-Setup-v1.9.0.exe",
+                "sha256":  "bea296d297a26921650fff9982ad8ef3210b6920b3c2394e3746796ab7508606",
+                "size":  68210269,
+                "notes":  "- Tái tạo năng lượng (Xayda): hào quang mới 3 giai đoạn theo máu.\n- Tự phát nổ (Xayda): quả cầu năng lượng mới, lớn dần theo thời gian gồng.\n- Kaioken: hào quang mới.\n- Thu Gọn Hành Trang / Rương Đồ: ô đồ hiện thêm số sao, cấp, hạn sử dụng và số lượng."
             }
 }
